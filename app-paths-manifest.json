@@ -1,0 +1,8 @@
+{
+  "/api/users/route": "app/api/users/route.js",
+  "/_not-found/page": "app/_not-found/page.js",
+  "/page": "app/page.js",
+  "/login/page": "app/login/page.js",
+  "/top/page": "app/top/page.js",
+  "/user-list/page": "app/user-list/page.js"
+}
